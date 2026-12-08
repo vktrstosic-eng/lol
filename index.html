@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svet Automobila</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 20px;
+            flex: 1 1 250px;
+        }
+        .card h2 {
+            margin-top: 0;
+            color: #0f172a;
+        }
+        .cena {
+            font-weight: bold;
+            color: #e11d48;
+            font-size: 1.1em;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1e293b;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Auto Salon "Brzina"</h1>
+        <p>Najbolji izbor novih i polovnih vozila</p>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Audi A4</h2>
+            <p><strong>Godište:</strong> 2022.</p>
+            <p><strong>Gorivo:</strong> Dizel</p>
+            <p><strong>Snaga:</strong> 190 KS</p>
+            <p class="cena">Cena: 28.500 €</p>
+        </div>
+
+        <div class="card">
+            <h2>BMW Serija 3</h2>
+            <p><strong>Godište:</strong> 2021.</p>
+            <p><strong>Gorivo:</strong> Benzin</p>
+            <p><strong>Snaga:</strong> 184 KS</p>
+            <p class="cena">Cena: 27.000 €</p>
+        </div>
+
+        <div class="card">
+            <h2>Volkswagen Golf 8</h2>
+            <p><strong>Godište:</strong> 2023.</p>
+            <p><strong>Gorivo:</strong> Hibrid</p>
+            <p><strong>Snaga:</strong> 150 KS</p>
+            <p class="cena">Cena: 24.900 €</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Auto Salon "Brzina" | Kontakt: info@autosalon.rs</p>
+    </footer>
+
+</body>
+</html>
